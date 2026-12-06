@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BT1,PinHeader_1x02_P2.54mm_Vertical,1,Battery_Cell,
+"D1, D2, D3, D4, D5, D6, D7, D8",LED_D3.0mm,8,LED,
+"J1, J2",PinHeader_1x03_P2.54mm_Vertical,2,Conn_01x03_Pin,
+"R1, R2, R4, R5, R6, R7, R8, R9",0603,8,330,
+R3,0603,1,10k,
+SW1,SW_PUSH_6mm_H4.3mm,1,MODE,
+U2,VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,1,ATtiny1616-M,
